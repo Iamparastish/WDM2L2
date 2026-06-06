@@ -1,0 +1,13 @@
+body
+{
+    background-color: darkslategrey;
+    background-image: linear-gradient(to bottom, darkblue, navy);
+    background-repeat: no-repeat;
+    background-position: top center;
+    font-family: Arial, sans-serif;
+}
+.page-header
+{
+    background-image: linear-gradient(to right, rgb(47, 80, 91), rgb(47, 80, 91));
+    
+}
